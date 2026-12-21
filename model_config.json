@@ -1,0 +1,23 @@
+{
+  "study_id": "korea-toothbrushing-fayherriot-spatialplus-2014-2024",
+  "outcome": "KCHS age-sex standardized adult toothbrushing after lunch (%) + design SE across 229 Korean districts (2014-2024)",
+  "analytic_rows": 2518,
+  "family": "gaussian_fay_herriot_logit",
+  "scale": "fixed_known_sampling_precision_1_over_v_logit",
+  "covariates": [
+    "university_graduate_share",
+    "walking_rate",
+    "urban_population_share",
+    "pop80_share",
+    "sex_ratio",
+    "screening_uptake",
+    "public_sport_fac_per100k",
+    "general_recipient_rate",
+    "clinics_per100k",
+    "moderate_pa_rate",
+    "fiscal_autonomy",
+    "physicians_per_1000"
+  ],
+  "negative_control": "hit_and_run_rate",
+  "inla_threads": "1:1"
+}
